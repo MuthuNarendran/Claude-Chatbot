@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "muthu-mushrooms-chatbot": {
+      "command": "python3",
+      "args": [
+        "/Users/muthunarendran/muthu-demo/Claude-Chatbot/backend/mcp_server.py"
+      ]
+    }
+  }
+}
